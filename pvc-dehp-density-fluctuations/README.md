@@ -23,7 +23,7 @@ All-atom MD of poly(vinyl chloride) plasticised with di(2-ethylhexyl) phthalate,
 | Tg from density | Hyperbolic fit (paper's Eq. 1) | 340 ± 37 K |
 | Tg from mobility | Kink in MSD vs T | ≈ 348 K (DEHP), ≈ 351 K (PVC) |
 | DEHP diffusion | Einstein relation in 20 K windows of the slow cool, fitted only where the MSD is linear | 0.75 × 10⁻⁵ (570 K) → 0.20 × 10⁻⁵ cm²/s (490 K); ≤ 0.061 × 10⁻⁵ at 450 K (upper bound) |
-| DEHP activation energy | Arrhenius fit of D(T), 390–590 K | ≈ 39 kJ/mol (38–42 depending on fit range) |
+| DEHP activation energy | Arrhenius fit of D(T), 390–590 K | ≈ 38 kJ/mol (38–42 depending on fit range) |
 | PVC end-to-end distance | Per chain, 600 → 300 K | ≈ 2.4 → 2.9 nm |
 | Compressibility κT, 300 K | Volume fluctuations | ≈ 4.0–4.5 × 10⁻¹⁰ Pa⁻¹ |
 
